@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho Individual - Edson Prata</title>
+    <!-- link para a ligação com o CSS -->
+    <link rel="stylesheet" href="edição.css">
+    <!-- 2. MathJax para fórmulas matemáticas -->
+    <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+    <header>
+        <!-- Colocando imagem -->
+        <figure>
+        <img src="Universidade_do_Namibe_-_UNINBE.jpg" width="200" height="100">
+        <figcaption> Faculdade de Ciências Sociais e Humanidade </figcaption>
+    </figure>  
+        <h1> Meu Site Académico HTML </h1> 
+<a href="#sob"> sobre o Trabalho  </a> 
+<a href="#mat"> Fórmula Matemática </a> 
+<a href="#cont"> Contactos </a>
+        <p>Disciplina: Computadores no Ensino | Professor: Gerson B Hungulu</p>
+    </header>
+
+    <section id="sob">
+        <h2>Sobre o Trabalho</h2>
+        <p>Este site foi desenvolvido no âmbito da disciplina de Computadores, para os estudantes do 4º Ano do curso de Ensino da Matemática demonstrarem competências em estruturação HTML e hospedagem via GitHub Pages.</p>
+        
+        <!-- Exemplo de LaTeX -->
+        <h2 id="mat"> Fórmula Matematica </h2>
+        <p>As fórmulas Matemáticas são ferramentas essenciais para resolver problemas de álgebra, geometria e estatística. Ajundam a reduzir o tempo de cálculo, mas devem ser usadas entendendo o contexto de cada grandeza, abaixo temos alguamas fórmulas:</p>
+        <h4>Produtos Notaveis</h4>
+        <p>$$ (a+b)^2=a^2+2ab+b^2 $$</p> <br>
+        <p>$$ (a-b)^2=a^2-2ab+b^2 $$</p> <br>
+        <p>$$ (a+b)(a-b)=a^2-b^2 $$</p>
+    </section>
+    <!-- criando uma caixa de dialogo -->
+    <section>
+        <h2> Mande-me suas sugestões para o programa </h2>
+        <form>
+            <div class="form-group">
+                <label for="name"> Nome</label>
+                <input type="text" id="name" placeholder="seu nome">
+            </div>
+            <div class="form-group">
+                <label for="e-mail"> E-mail </label>
+                <input type="e-mail" id="e-mail" placeholder="seu @gmail.com">
+             </div>
+              <div class="form-group">
+              <label for="mensagem"> Mensagem </label>
+              <textarea id="mensagem" rows="5" placeholder="suas sugestões ..."> </textarea>
+
+              </div>
+              <button type="submit"> Submeter Mensagem </button>
+        </form>
+
+    </section>
+
+    <section style="text-align: center;">
+        <h2>Informações do Estudante </h2>
+        <button id="btnEquipa" class="btn-equipa">Ver dados</button>    
+    </section>
+
+    <!-- Estrutura da Janela Modal -->
+    <div id="modalEquipa" class="modal">
+        <div class="modal-content">
+            <span id="fecharModal" style="float:right; cursor:pointer; font-weight:bold;">&times;</span>
+            <h2>Informações do Estudante</h2>
+            <p>Nome: Edson Madureira Prata António</p>
+            <p>Número: 924867543</p>
+            <p>Turma: 4º Ano-Matemática</p>
+        </div>
+    </div>
+<section>
+    <!--Rodapé-->   
+<footer>
+    <p> 2026- Site Académico/ Deselvolvido por Edson Prata </p>
+    <h4 id="cont">Contactos:</h4>
+    <p>
+ e-mail:<a href="mailto:edsonprata@gmail.ao">edsonprata@gmail.com</a> <br>
+Contactavel pelo número unitel<a href="tel:+244924867545">+244 924 867 545  
+</a>
+</p>
+</footer>
+</section>
+
+    <!-- 3. Ligação ao ficheiro JavaScript -->
+    <script src="js/index.js" defer></script>
+</body>
+</html>
